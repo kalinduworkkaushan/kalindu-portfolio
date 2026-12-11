@@ -1,9 +1,10 @@
+
 const email = 'kalinduworkkaushan@gmail.com';
 const github = 'https://github.com/kalinduworkkaushan';
 const linkedin = 'https://linkedin.com/in/kalindu-kaushan';
 
 const education = {
-  dates: 'COMPLETED JUNE 2025',
+  dates: 'COMPLETED 1 JULY 2025',
   degree: 'BSc in Information Technology',
   institution: 'Sri Lanka Institute of Information Technology (SLIIT)',
   award: 'Performance-Based Dean’s List Scholarship',
@@ -28,6 +29,8 @@ const dysgraphiaHelper = {
     'Built React features for a canvas-based writing task, image upload, Tesseract.js OCR and therapy recommendations.',
   ],
   tech: ['React', 'FastAPI', 'TensorFlow', 'MobileNetV2', 'Tesseract.js'],
+  github: 'https://github.com/kalinduworkkaushan/dysgraphia-ai',
+  live: 'https://dysgraphia-ai.vercel.app/',
   status: '2024 – 2025',
 };
 
@@ -45,6 +48,45 @@ const recipeManagement = {
   ],
   tech: ['React', 'Node.js', 'Express.js', 'MongoDB', 'REST APIs'],
   status: '2023 – 2024',
+};
+
+const bankOperationsIntelligence = {
+  title: 'Bank Operations Intelligence',
+  category: 'DATA ANALYTICS · MACHINE LEARNING',
+  visual: 'dashboard',
+  type: 'Personal project',
+  description:
+    'A banking transaction analytics and anomaly-detection dashboard built using synthetic transaction data. The project combines PostgreSQL, Python and Streamlit to explore transaction patterns and identify potentially unusual activity using an Isolation Forest model.',
+  highlights: [
+    'Generated and analysed a synthetic dataset containing 10,000 banking transactions.',
+    'Used PostgreSQL for transaction data storage and SQL-based analysis.',
+    'Implemented Isolation Forest for unsupervised anomaly detection.',
+    'Built a Streamlit dashboard to explore transaction activity, customer metrics and flagged anomalies.',
+  ],
+  tech: ['Python', 'PostgreSQL', 'SQL', 'Streamlit', 'Pandas', 'Scikit-learn', 'Isolation Forest'],
+  github: 'https://github.com/kalinduworkkaushan/bank-operations-intelligence',
+  live: 'https://bank-operations-intelligence.streamlit.app/',
+  status: '2026',
+};
+
+const bankingOperationsAssistant = {
+  title: 'Banking Operations Assistant',
+  category: 'FULL-STACK APPLICATION · APPLIED MACHINE LEARNING',
+  visual: 'dashboard',
+  type: 'Personal project',
+  description:
+    'An ML-assisted banking operations prototype that classifies customer service requests and supports a human-review workflow. It combines a React and TypeScript frontend, FastAPI backend, SQLite storage and a TF-IDF with Logistic Regression classification model.',
+  highlights: [
+    'Built a React and TypeScript dashboard with request submission, request queue and operational metrics.',
+    'Developed FastAPI endpoints for request submission, health checks and ML-assisted classification.',
+    'Trained a TF-IDF and Logistic Regression model to classify requests into banking support categories.',
+    'Achieved 93.3% accuracy and 0.9327 macro F1 on a fixed 30-record synthetic holdout dataset.',
+    'Implemented human-review handling for requests rather than allowing automated banking actions.',
+  ],
+  tech: ['React', 'TypeScript', 'Python', 'FastAPI', 'SQLite', 'Scikit-learn', 'TF-IDF'],
+  github: 'https://github.com/kalinduworkkaushan/banking-operations-assistant',
+  live: 'https://banking-operations-assistant-system.vercel.app/',
+  status: 'Frontend deployed · Backend deployment pending',
 };
 
 const bit64Deployment = {
@@ -125,7 +167,11 @@ export const portfolio = {
   tagline: 'React & Python Developer | Full-Stack Applications | Applied ML',
   intro:
     'An Information Technology graduate from SLIIT with a six-month web development internship and hands-on experience building React interfaces, REST APIs and database-backed applications. I have worked with Python, Java and JavaScript stacks, and led the machine-learning component of my final-year project.',
-  resume: { available: true, url: '/cv/Kalindu-Gunawardane-Developer-Resume.pdf', filename: 'Kalindu-Gunawardane-Developer-Resume.pdf' },
+  resume: {
+    available: true,
+    url: '/cv/Kalindu-Gunawardane-Developer-Resume.pdf',
+    filename: 'Kalindu-Gunawardane-Developer-Resume.pdf',
+  },
   aboutTitle: 'About me',
   about: [
     'I’m an IT graduate from the Sri Lanka Institute of Information Technology (SLIIT), where I received the Performance-Based Dean’s List Scholarship. My interests span full-stack application development, backend engineering and practical machine learning.',
@@ -143,8 +189,14 @@ export const portfolio = {
     { title: 'Cloud & workflow', icon: 'cloud', items: ['AWS Cloud Foundations', 'Azure AZ-900', 'Docker (basic)', 'VPS Hosting', 'Vercel', 'Git/GitHub', 'Agile/Scrum'] },
   ],
   projectsTitle: 'Selected development projects',
-  projectsSubtitle: 'Two projects from my coursework, with an emphasis on the engineering decisions and features I contributed.',
-  projects: [dysgraphiaHelper, recipeManagement],
+  projectsSubtitle:
+    'Selected academic and personal projects covering full-stack development, applied machine learning and banking operations.',
+  projects: [
+    dysgraphiaHelper,
+    recipeManagement,
+    bankOperationsIntelligence,
+    bankingOperationsAssistant,
+  ],
   experienceTitle: 'Professional experience',
   experience: developerExperience,
   experienceFirst: false,
@@ -164,7 +216,11 @@ export const itSupport = {
   tagline: 'IT Support | Windows & Hardware | Networking | Linux & Cloud Foundations',
   intro:
     'An IT graduate with hands-on first-level IT support experience in a Colombo hotel, covering Windows troubleshooting, printers, IP networking, switches, routers, POS systems and staff computer setup. I also bring six months of experience resolving application issues in a live development team, plus practical VPS, Linux and cloud foundations.',
-  resume: { available: true, url: '/cv/Kalindu-Kaushan-Gunawardane-IT-Support.pdf', filename: 'Kalindu-Kaushan-Gunawardane-IT-Support.pdf' },
+  resume: {
+    available: true,
+    url: '/cv/Kalindu-Kaushan-Gunawardane-IT-Support.pdf',
+    filename: 'Kalindu-Kaushan-Gunawardane-IT-Support.pdf',
+  },
   aboutTitle: 'About my IT support background',
   about: [
     'I’m an SLIIT Information Technology graduate with practical exposure to first-level support, end-user troubleshooting and day-to-day systems operations. At Cinnamon Lakeside, I supported staff and guests in a live hotel environment where reliable computers, printers, connectivity and POS systems mattered to daily operations.',
@@ -228,8 +284,14 @@ export const dataAnalyst = {
   skillsTitle: 'Data & technical skills',
   skillsSubtitle: 'A practical foundation across programming, databases, machine learning and application development.',
   projectsTitle: 'Data-driven project work',
-  projectsSubtitle: 'Two project examples showing machine-learning integration, APIs and database-backed applications.',
-  projects: [dysgraphiaHelper, recipeManagement],
+  projectsSubtitle:
+    'Projects covering applied machine learning, transaction analytics, anomaly detection and ML-assisted banking operations.',
+  projects: [
+    dysgraphiaHelper,
+    recipeManagement,
+    bankOperationsIntelligence,
+    bankingOperationsAssistant,
+  ],
   contactTitle: 'Interested in practical data and ML work?',
   contactDescription:
     'I’m interested in junior opportunities involving Python, SQL, databases, data applications and practical machine learning.',
